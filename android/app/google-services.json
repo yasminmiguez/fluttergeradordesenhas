@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "616880941281",
+    "project_id": "gerador-senha-f22b3",
+    "storage_bucket": "gerador-senha-f22b3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:616880941281:android:02ee2b50e7ef174dd66fa0",
+        "android_client_info": {
+          "package_name": "br.com.yasminmiguez.gerador_senhas"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAB5_EQ_B-uSZNnAjaL2U_DPlNqZX43tDY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
